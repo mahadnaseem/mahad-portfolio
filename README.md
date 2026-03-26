@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mahad Naseem — Portfolio
 
-## Getting Started
+Personal portfolio website for Mahad Naseem, BI Analyst and Data & AI Engineer based in Karachi, Pakistan. Built with a dark editorial aesthetic — think Bloomberg Terminal meets luxury design portfolio.
 
-First, run the development server:
+## Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+| Layer | Technology |
+|---|---|
+| Framework | Next.js 16 (App Router) |
+| Language | TypeScript |
+| Styling | Tailwind CSS v4 |
+| Animations | Framer Motion v12 |
+| Fonts | Cormorant Garamond + IBM Plex Mono (via next/font/google) |
+| Deployment | Vercel |
+
+## Packages
+
+```json
+{
+  "next": "16.2.1",
+  "react": "19.2.4",
+  "framer-motion": "^12.38.0",
+  "tailwindcss": "^4",
+  "typescript": "^5"
+}
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Sections
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Hero** — Full-screen display with animated name, stats, social links, and floating role card
+- **About** — Bio, career highlights metrics, and currently-building snapshot
+- **Experience** — Editorial timeline: Swich (Numbers Pvt. Ltd.), Liberty Books, Marketlytics
+- **Skills** — Categorized skill grid across Data & Viz, ML/AI, Backend & Cloud, and Data Engineering
+- **Projects** — Project cards with image reveals: Weather Predictor, Skin Type Prediction, Global Terrorism Analysis, Chat with Multiple PDFs, Heart Attack Analysis
+- **Contact** — CTA, contact links, and resume download
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Design
 
-## Learn More
+- Dark background (`#080808`) with electric teal accent (`#00c8b8`)
+- Cormorant Garamond for display/heading text — editorial, luxury feel
+- IBM Plex Mono for UI and body text — data terminal aesthetic
+- Scroll-triggered entrance animations and staggered page load sequence
+- Fixed navbar with blur-on-scroll and active section tracking
+- Fully responsive with mobile hamburger menu
 
-To learn more about Next.js, take a look at the following resources:
+## Local Development
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm install
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open [http://localhost:3000](http://localhost:3000) to view in the browser.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run build   # production build
+npm run lint    # ESLint check
+```
