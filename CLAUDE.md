@@ -1,7 +1,7 @@
 # Mahad Naseem — Personal Portfolio Website
 
 ## Project Overview
-A personal portfolio website for Mahad Naseem — a BI Analyst and emerging Data/AI professional based in Karachi, Pakistan. This site should feel like it belongs to someone who builds fintech infrastructure, not a generic developer template.
+A personal portfolio website for Mahad Naseem — a BI Analyst and emerging Data/AI professional based in Karachi, Pakistan. This site should feel like it belongs to someone who builds data infrastructure, not a generic developer template.
 
 ## Tech Stack
 - Next.js 15 (App Router)
@@ -21,20 +21,20 @@ A personal portfolio website for Mahad Naseem — a BI Analyst and emerging Data
 
 ### 1. Hero
 - Name: Mahad Naseem
-- Tagline: Business Intelligence Analyst — building data infrastructure for fintech
+- Tagline: Data & AI Engineer
 - Subtle animated background (noise texture, gradient mesh, or geometric pattern)
 - Links to LinkedIn, GitHub, Email
 
 ### 2. About
-- BI Analyst at Swich (Numbers Pvt. Ltd.), a Karachi-based fintech startup
+- BI Analyst at Swich (Numbers Pvt. Ltd.), a Pakistan-based fintech startup
 - Previously: Data Analyst at Liberty Books, Data & AI Intern at Marketlytics
 - Education: BE Computer & Information Systems Engineering, NED University (2020-2024)
 - Certifications: Associate Data Scientist (DataCamp)
-- Currently building: payment gateways, fraud detection, AI-driven lead systems, settlement pipelines
+- Currently building: data pipelines, AI-driven lead systems, business analytics
 
 ### 3. Experience (Timeline or Cards)
 **Swich (Numbers Pvt. Ltd.)** — Business Intelligence Analyst | Jul 2025 – Present
-- Scaled transaction reporting 95% (30k → 400k+ daily records) via SQL optimization
+- Scaled transaction reporting 95% (30k → 400k+ daily records) via SQL-based aggregation
 - Automated monthly TPV reporting across 4 services covering 1.5M+ transactions (Airflow + Docker)
 - Built AI-driven lead qualification: Urdu voice bot (OpenAI Realtime API) + WhatsApp automation + Azure Functions (~$0.20/call)
 - Full-stack settlement ETL pipeline (FastAPI + Airflow + Power BI) with merchant costing engine
@@ -50,7 +50,7 @@ A personal portfolio website for Mahad Naseem — a BI Analyst and emerging Data
 
 **Marketlytics** — Data & AI Intern | Jun 2024 – Aug 2024
 - Power BI dashboard integrating Google BigQuery + GA4 for US client
-- Forecasting models and YoY comparison metrics
+- Forecasting in Power BI and YoY comparison metrics
 - 80% reduction in data query times via scheduled incremental refresh
 
 ### 4. Skills (Visual/Interactive)
@@ -59,12 +59,12 @@ A personal portfolio website for Mahad Naseem — a BI Analyst and emerging Data
 - **Backend & Cloud**: Flask, FastAPI, WebRTC, Docker, AWS S3, Azure Functions, Postman
 - **Data Engineering**: ETL Pipeline Design, SSIS, Apache Airflow, Stored Procedures
 
-### 5. Projects (Cards with hover effects)
-- **Math Solver ChatBot** (Client Project): Flask backend, Pix2Text OCR + Google Gemini API, MySQL chat history
-- **AI-Driven Lead Qualification System**: Urdu voice bot, WhatsApp automation, Azure Functions webhooks
-- **Fraud Detection Engine**: Multi-factor risk scoring across 460K+ users
-- **Weather Predictor**: ML classification models with full EDA pipeline
-- **RAG Academic Chatbot** (Final Year Project): ChromaDB + LLM for engineering students
+### 5. Projects (Cards with hover effects, for each project i have added the relevant image, all are in the images folder with similar namings to the project, move and play around with those images as per need)
+- **Weather Predictor**: Developed a weather prediction application utilizing advanced machine learning techniques and multi-class classification models.
+- **Skin Type Prediction**: Fine-tuned ResNet50 model to predict skin type (oily, normal, dry) based on a user-uploaded image.
+- **Global Terrorism Analysis**: Performed EDA on Global Terrorism utilizing a Kaggle dataset to highlight countries that suffered the most and years with the most tragedies.
+- **Chat with Multiple PDFs**: Streamlit application enabling users to query multiple PDFs. Leverages LangChain, FAISS for text processing/embeddings, and an open-source HuggingFace LLM for conversational retrieval.
+- **Heart Attack Analysis & Prediction**: Performed data analysis to identify key factors contributing to heart attacks and developed predictive models using logistic regression, k-nearest neighbors, and random forest classifiers.
 
 ### 6. Contact
 - Email: mahadnaseem900@gmail.com
